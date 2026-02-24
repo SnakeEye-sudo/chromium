@@ -841,7 +841,7 @@ FROM ubuntu:22.04
 # Set environment variables
 ENV DEBIAN_FRONTEND=noninteractive
 
-# Install Mantatory tools (curl git python3) and optional tools (vim sudo)
+# Install Mandatory tools (curl git python3) and optional tools (vim sudo)
 RUN apt-get update && \
     apt-get install -y curl git lsb-release python3 git file vim sudo && \
     rm -rf /var/lib/apt/lists/*
